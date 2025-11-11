@@ -1,9 +1,9 @@
 const mineflayer = require('mineflayer');
 
 const bot = mineflayer.createBot({
-  host: 'YOUR_ATERNOS_IP', // حط هنا عنوان السيرفر
-  port: 25565,
-  username: 'AFK_Bot',
+  host: 'catnerd.aternos.me', // حط هنا عنوان السيرفر
+  port: 12317,
+  username: 'subscribe',
   version: false
 });
 
